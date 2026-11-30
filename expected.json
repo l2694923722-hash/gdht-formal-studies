@@ -1,0 +1,28 @@
+{
+  "z3": "4.15.4",
+  "negated_obligations": {
+    "material_and_domain": "unsat",
+    "exact_quotient": "unsat",
+    "both_empty_absorbing": "unsat",
+    "repair_by_three": "unsat",
+    "full_persists": "unsat",
+    "no_missing_component_penalty": "unsat"
+  },
+  "concrete_inputs": 3584,
+  "without_phase_counterexample": [
+    [
+      1,
+      2,
+      5,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      5,
+      0,
+      0
+    ]
+  ]
+}
