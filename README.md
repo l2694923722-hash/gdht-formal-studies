@@ -1,4 +1,15 @@
-# GDHT Formal Case 01 · Macroscopic closure and conditional recovery
+# GDHT Formal Studies
+
+WhiteMoonsoil Ω-Lab Research Team · Jilin Province WhiteMoonsoil Technology Co., Ltd. · Yide Lin
+
+| Entry | Research question | Verification |
+|---|---|---|
+| [Case 01 · Macroscopic closure and conditional recovery](#case-01--macroscopic-closure-and-conditional-recovery) | Which microscopic details can be discarded while preserving the next macroscopic state? | Z3 and exhaustive implementation checks |
+| [Case 02 · Joint recovery under simultaneous and shared service](cases/02-joint-recovery/README.md) | When do two recovery deadlines combine by maximum, and when is their sum required? | Lean 4 |
+
+The archived snapshot currently covers Case 01. [Series archive](https://doi.org/10.5281/zenodo.24710951) · [Case 01, version 0.1.0](https://doi.org/10.5281/zenodo.24710952)
+
+## Case 01 · Macroscopic closure and conditional recovery
 
 WhiteMoonsoil Ω-Lab Research Team · Jilin Province WhiteMoonsoil Technology Co., Ltd. · Yide Lin
 
