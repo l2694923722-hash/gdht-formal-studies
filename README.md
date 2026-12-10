@@ -1,5 +1,7 @@
 # GDHT Formal Studies
 
+**Tide (潮汐)** is the name of the G*DHT mathematical framework. This series documents its formal case studies. Each case states its assumptions, result and verification method.
+
 WhiteMoonsoil Ω-Lab Research Team · Jilin Province WhiteMoonsoil Technology Co., Ltd. · Yide Lin
 
 | Entry | Research question | Verification |
