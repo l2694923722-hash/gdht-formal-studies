@@ -8,8 +8,9 @@ WhiteMoonsoil Ω-Lab Research Team · Jilin Province WhiteMoonsoil Technology Co
 |---|---|---|
 | [Case 01 · Macroscopic closure and conditional recovery](#case-01--macroscopic-closure-and-conditional-recovery) | Which microscopic details can be discarded while preserving the next macroscopic state? | Z3 and exhaustive implementation checks |
 | [Case 02 · Joint recovery under simultaneous and shared service](cases/02-joint-recovery/README.md) | When do two recovery deadlines combine by maximum, and when is their sum required? | Lean 4 |
+| [Case 03 · More distinguishable states with fewer tests](cases/03-intervention-budgets/README.md) | How do the intervention budget and observation horizon change which states can be distinguished? | Lean 4, exhaustive Python checks and an offline interactive example |
 
-The archived snapshot currently covers Case 01. [Series archive](https://doi.org/10.5281/zenodo.24710951) · [Case 01, version 0.1.0](https://doi.org/10.5281/zenodo.24710952)
+[Series archive](https://doi.org/10.5281/zenodo.24710951) · [Version 0.1.0](https://doi.org/10.5281/zenodo.24710952) · [Version 0.2.0](https://doi.org/10.5281/zenodo.24737129) · [Case 03 in Chinese](cases/03-intervention-budgets/中文说明.md)
 
 ## Case 01 · Macroscopic closure and conditional recovery
 
